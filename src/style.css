@@ -1,0 +1,151 @@
+
+/* Colores de Academia Hextech */
+:root {
+  --lol-blue-dark: #091428;
+  --lol-blue-deep: #030811;
+  --lol-gold-1: #c8aa6e;
+  --lol-gold-2: #f0e6d2;
+  --lol-gold-dark: #785a28;
+  --lol-hextech-light: #0ac8b9;
+  --lol-text-muted: #a09b8c;
+  --lol-border: #1e282d;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--lol-blue-dark);
+  background-image: radial-gradient(
+          circle at center,
+          #0a1e2f 0%,
+          #030811 100%
+  );
+  color: var(--lol-gold-2);
+  font-family: 'Spiegel', Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+}
+
+/* Encabezado */
+header {
+  width: 100%;
+  background: rgba(1, 10, 19, 0.90);
+  border-bottom: 2px solid var(--lol-gold-dark);
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+}
+
+header h1 {
+  font-family: 'Beaufort for LOL', Georgia, serif;
+  font-size: clamp(26px, 4vw, 38px);
+  letter-spacing: 3px;
+  color: var(--lol-gold-1);
+  text-transform: uppercase;
+  text-shadow: 0 0 12px rgba(200, 170, 110, 0.4);
+}
+
+header p {
+  color: var(--lol-hextech-light);
+  font-size: 15px;
+  letter-spacing: 1.5px;
+  margin-top: 10px;
+  text-transform: uppercase;
+}
+
+/* Distribución de los paneles */
+.contenido {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 30px;
+  max-width: 1300px;
+  margin: 30px auto;
+  padding: 0 25px;
+}
+
+.contenido .materia-panel,
+.contenido .profesor-card {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.contenido .materia-panel {
+  grid-column: 1;
+}
+
+.contenido .profesor-card {
+  grid-column: 2;
+}
+
+/* Selectores */
+select {
+  cursor: pointer;
+  font-size: 15px;
+  transition: box-shadow 0.3s;
+}
+
+select:hover:not(:disabled) {
+  box-shadow: 0 0 12px rgba(200, 170, 110, 0.3);
+}
+
+select:focus {
+  outline: 1px solid var(--lol-gold-1);
+}
+
+/* Adaptación a celulares y tabletas */
+@media (max-width: 850px) {
+  .contenido {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0 15px;
+  }
+
+  .contenido .materia-panel,
+  .contenido .profesor-card {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  header p {
+    font-size: 11px;
+  }
+
+  .selectores {
+    padding: 0 15px;
+  }
+
+  .selector {
+    width: 100%;
+  }
+
+  .selector select {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+  }
+}

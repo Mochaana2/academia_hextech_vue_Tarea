@@ -1,0 +1,886 @@
+{
+  "carrera": "Ingeniería en Sistemas Computacionales",
+  "semestres": [
+    {
+      "numero": 1,
+      "nombre": "1er semestre",
+      "materias": [
+        {
+          "nombre": "Cálculo Diferencial",
+          "codigo": "ACF-0901",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 85,
+            "complejidad": 90,
+            "claridad": 60,
+            "asistencia": 75,
+            "examenes": 90
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Hugo José Bojorquez Marrufo",
+              "foto": "/Imagenes_Profes_LOL/Hugo_Yasuo.png",
+              "dificultadMaestro": 2,
+              "calificacion": 3
+            }
+          ]
+        },
+        {
+          "nombre": "Fundamentos de Investigación",
+          "codigo": "SCD-1020",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 75,
+            "complejidad": 70,
+            "claridad": 80,
+            "asistencia": 70,
+            "examenes": 75
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Walter Ivan Manzanilla Yuit",
+              "foto": "/Imagenes_Profes_LOL/Walter_Ryze.png",
+              "dificultadMaestro": 3,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Fundamentos de Programación",
+          "codigo": "SCD-1007",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 70,
+            "complejidad": 80,
+            "claridad": 65,
+            "asistencia": 80,
+            "examenes": 80
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Mario Arsenio Ucan Ku",
+              "foto": "/Imagenes_Profes_LOL/Mario_tryndamere.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Matemáticas Discretas",
+          "codigo": "SCD-1011",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 80,
+            "complejidad": 65,
+            "claridad": 85,
+            "asistencia": 75,
+            "examenes": 60
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Luis Gilverto Tec Cetz",
+              "foto": "/Imagenes_Profes_LOL/Tec_Bardo.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Taller de Ética",
+          "codigo": "SCD-1019",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 85,
+            "complejidad": 85,
+            "claridad": 55,
+            "asistencia": 70,
+            "examenes": 85
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Jesús Epifanio Bote May",
+              "foto": "/Imagenes_Profes_LOL/Hugo_Olaf.png",
+              "dificultadMaestro": 1,
+              "calificacion": 3
+            }
+          ]
+        },
+        {
+          "nombre": "Taller de Administración",
+          "codigo": "SCC-1014",
+          "dificultadMateria": 1,
+          "stats": {
+            "cargaTrabajo": 30,
+            "complejidad": 25,
+            "claridad": 95,
+            "asistencia": 90,
+            "examenes": 30
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Nefris Julie Guadalupe Abraham",
+              "foto": "/Imagenes_Profes_LOL/Nefris_Ambessa.png",
+              "dificultadMaestro": 1,
+              "calificacion": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "nombre": "2do semestre",
+      "materias": [
+        {
+          "nombre": "Cálculo Integral",
+          "codigo": "ACF0902-CSC",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 70,
+            "complejidad": 65,
+            "claridad": 85,
+            "asistencia": 80,
+            "examenes": 70
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Hugo José Bojorquez Marrufo",
+              "foto": "/Imagenes_Profes_LOL/Hugo_Yasuo.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Álgebra Lineal",
+          "codigo": "ACF0903-CSC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 80,
+            "complejidad": 85,
+            "claridad": 60,
+            "asistencia": 75,
+            "examenes": 85
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Nefris Julie Guadalupe Abraham",
+              "foto": "/Imagenes_Profes_LOL/Nefris_Ambessa.png",
+              "dificultadMaestro": 3,
+              "calificacion": 3
+            }
+          ]
+        },
+        {
+          "nombre": "Contabilidad Financiera",
+          "codigo": "AEC1008-CSC",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 75,
+            "complejidad": 75,
+            "claridad": 70,
+            "asistencia": 80,
+            "examenes": 75
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Nefris Julie Guadalupe Abraham",
+              "foto": "/Imagenes_Profes_LOL/Nefris_Ambessa.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Química",
+          "codigo": "AEC1058-CSC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 90,
+            "complejidad": 85,
+            "claridad": 75,
+            "asistencia": 70,
+            "examenes": 80
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Luis Gilverto Tec Cetz",
+              "foto": "/Imagenes_Profes_LOL/Tec_Bardo.png",
+              "dificultadMaestro": 3,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Programación Orientada a Objetos",
+          "codigo": "AED1286-CSC",
+          "dificultadMateria": 1,
+          "stats": {
+            "cargaTrabajo": 50,
+            "complejidad": 40,
+            "claridad": 80,
+            "asistencia": 85,
+            "examenes": 30
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Walter Ivan Manzanilla Yuit",
+              "foto": "/Imagenes_Profes_LOL/Walter_Ryze.png",
+              "dificultadMaestro": 1,
+              "calificacion": 5
+            }
+          ]
+        },
+        {
+          "nombre": "Probabilidad y Estadística",
+          "codigo": "AEF1052-CSC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 85,
+            "complejidad": 90,
+            "claridad": 70,
+            "asistencia": 75,
+            "examenes": 85
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Edeina Sarai Canul Pech",
+              "foto": "/Imagenes_Profes_LOL/Edeina_Ashe.png",
+              "dificultadMaestro": 3,
+              "calificacion": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "nombre": "3er semestre",
+      "materias": [
+        {
+          "nombre": "Desarrollo Sustentable",
+          "codigo": "ACD0908-CSC",
+          "dificultadMateria": 1,
+          "stats": {
+            "cargaTrabajo": 35,
+            "complejidad": 20,
+            "claridad": 95,
+            "asistencia": 90,
+            "examenes": 25
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Nefris Julie Guadalupe Abraham",
+              "foto": "/Imagenes_Profes_LOL/Nefris_Ambessa.png",
+              "dificultadMaestro": 1,
+              "calificacion": 5
+            }
+          ]
+        },
+        {
+          "nombre": "Cálculo Vectorial",
+          "codigo": "ACF0904-CSC",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 70,
+            "complejidad": 75,
+            "claridad": 65,
+            "asistencia": 80,
+            "examenes": 80
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Jesús Epifanio Bote May",
+              "foto": "/Imagenes_Profes_LOL/Hugo_Olaf.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Estructura de Datos",
+          "codigo": "AED1026-CSC",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 75,
+            "complejidad": 70,
+            "claridad": 70,
+            "asistencia": 75,
+            "examenes": 75
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Mario Arsenio Ucan Ku",
+              "foto": "/Imagenes_Profes_LOL/Mario_tryndamere.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Cultura Empresarial",
+          "codigo": "SCC1005-CSC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 80,
+            "complejidad": 85,
+            "claridad": 60,
+            "asistencia": 75,
+            "examenes": 85
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Nefris Julie Guadalupe Abraham",
+              "foto": "/Imagenes_Profes_LOL/Nefris_Ambessa.png",
+              "dificultadMaestro": 3,
+              "calificacion": 3
+            }
+          ]
+        },
+        {
+          "nombre": "I.D.O",
+          "codigo": "SCC1013-CSC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 85,
+            "complejidad": 90,
+            "claridad": 55,
+            "asistencia": 70,
+            "examenes": 90
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. José Luis Tamayo Canul",
+              "foto": "/Imagenes_Profes_LOL/Tamayo_Darius.png",
+              "dificultadMaestro": 3,
+              "calificacion": 3
+            }
+          ]
+        },
+        {
+          "nombre": "Física General",
+          "codigo": "SCF1006-CSC",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 70,
+            "complejidad": 65,
+            "claridad": 80,
+            "asistencia": 80,
+            "examenes": 70
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Edeina Sarai Canul Pech",
+              "foto": "/Imagenes_Profes_LOL/Edeina_Ashe.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "nombre": "4to semestre",
+      "materias": [
+        {
+          "nombre": "Ecuaciones Diferenciales",
+          "codigo": "ACF0905-CSC",
+          "dificultadMateria": 1,
+          "stats": {
+            "cargaTrabajo": 40,
+            "complejidad": 35,
+            "claridad": 85,
+            "asistencia": 85,
+            "examenes": 35
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Hugo José Bojorquez Marrufo",
+              "foto": "/Imagenes_Profes_LOL/Hugo_Yasuo.png",
+              "dificultadMaestro": 1,
+              "calificacion": 5
+            }
+          ]
+        },
+        {
+          "nombre": "Fundamentos de Base de Datos",
+          "codigo": "AEF1031-CSC",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 65,
+            "complejidad": 70,
+            "claridad": 70,
+            "asistencia": 80,
+            "examenes": 70
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Danice Deyanira Cano Barrón",
+              "foto": "/Imagenes_Profes_LOL/Danice_Ilaoi.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Métodos Numéricos",
+          "codigo": "SCC1017-CSC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 80,
+            "complejidad": 85,
+            "claridad": 60,
+            "asistencia": 75,
+            "examenes": 85
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Jesús Epifanio Bote May",
+              "foto": "/Imagenes_Profes_LOL/Hugo_Olaf.png",
+              "dificultadMaestro": 3,
+              "calificacion": 3
+            }
+          ]
+        },
+        {
+          "nombre": "Prácticas Electrónicas y Aplicaciones Digitales",
+          "codigo": "SCD1018-CSC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 85,
+            "complejidad": 80,
+            "claridad": 70,
+            "asistencia": 75,
+            "examenes": 80
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Luis Gilverto Tec Cetz",
+              "foto": "/Imagenes_Profes_LOL/Tec_Bardo.png",
+              "dificultadMaestro": 3,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Simulación",
+          "codigo": "SCD1022-CSC",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 75,
+            "complejidad": 70,
+            "claridad": 80,
+            "asistencia": 80,
+            "examenes": 70
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Walter Ivan Manzanilla Yuit",
+              "foto": "/Imagenes_Profes_LOL/Walter_Ryze.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Tópicos de Programación",
+          "codigo": "SCD1027-CSC",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 80,
+            "complejidad": 75,
+            "claridad": 85,
+            "asistencia": 75,
+            "examenes": 65
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Mario Arsenio Ucan Ku",
+              "foto": "/Imagenes_Profes_LOL/Mario_tryndamere.png",
+              "dificultadMaestro": 2,
+              "calificacion": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "nombre": "5to semestre",
+      "materias": [
+        {
+          "nombre": "Fundamentos de Telecomunicación",
+          "codigo": "AEC1034-ASC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 80,
+            "complejidad": 85,
+            "claridad": 60,
+            "asistencia": 75,
+            "examenes": 85
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. José Luis Tamayo Canul",
+              "foto": "/Imagenes_Profes_LOL/Tamayo_Darius.png",
+              "dificultadMaestro": 3,
+              "calificacion": 3
+            }
+          ]
+        },
+        {
+          "nombre": "Sistemas Operativos",
+          "codigo": "AEC1061-ASC",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 70,
+            "complejidad": 75,
+            "claridad": 70,
+            "asistencia": 80,
+            "examenes": 75
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Jesús Epifanio Bote May",
+              "foto": "/Imagenes_Profes_LOL/Hugo_Olaf.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Taller de Base de Datos",
+          "codigo": "SCA1025-ASC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 85,
+            "complejidad": 90,
+            "claridad": 55,
+            "asistencia": 70,
+            "examenes": 90
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Danice Deyanira Cano Barrón",
+              "foto": "/Imagenes_Profes_LOL/Danice_Ilaoi.png",
+              "calificacion": 3
+            }
+          ]
+        },
+        {
+          "nombre": "Fundamentos de Ingeniería de Software",
+          "codigo": "SCC1007-ASC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 85,
+            "complejidad": 85,
+            "claridad": 65,
+            "asistencia": 75,
+            "examenes": 85
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Danice Deyanira Cano Barrón",
+              "foto": "/Imagenes_Profes_LOL/Danice_Ilaoi.png",
+              "dificultadMaestro": 3,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Graficación",
+          "codigo": "SCC1010-ASC",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 90,
+            "complejidad": 90,
+            "claridad": 60,
+            "asistencia": 70,
+            "examenes": 90
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Edeina Sarai Canul Pech",
+              "foto": "/Imagenes_Profes_LOL/Edeina_Ashe.png",
+              "dificultadMaestro": 3,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Arquitectura de Computadoras",
+          "codigo": "SCD1003-ASC",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 75,
+            "complejidad": 70,
+            "claridad": 80,
+            "asistencia": 80,
+            "examenes": 70
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Luis Gilverto Tec Cetz",
+              "foto": "/Imagenes_Profes_LOL/Tec_Bardo.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "nombre": "6to semestre",
+      "materias": [
+        {
+          "nombre": "Lenguajes y Autómatas 1",
+          "codigo": "AEF-1052",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 60,
+            "complejidad": 65,
+            "claridad": 75,
+            "asistencia": 80,
+            "examenes": 70
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Mario Arsenio Ucan Ku",
+              "foto": "/Imagenes_Profes_LOL/Mario_tryndamere.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Redes de Computadoras",
+          "codigo": "ACF-0904",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 85,
+            "complejidad": 90,
+            "claridad": 55,
+            "asistencia": 75,
+            "examenes": 90
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Jose Luis Tamayo Canul",
+              "foto": "/Imagenes_Profes_LOL/Tamayo_Darius.png",
+              "dificultadMaestro": 3,
+              "calificacion": 3
+            }
+          ]
+        },
+        {
+          "nombre": "Taller de sistemas operativos",
+          "codigo": "SCA-1025",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 75,
+            "complejidad": 70,
+            "claridad": 85,
+            "asistencia": 80,
+            "examenes": 65
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Rigoberto Mukul",
+              "foto": "/Imagenes_Profes_LOL/Rigoberto_Graves.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Taller de sistemas operativos",
+          "codigo": "SCD-1013",
+          "dificultadMateria": 1,
+          "stats": {
+            "cargaTrabajo": 60,
+            "complejidad": 50,
+            "claridad": 90,
+            "asistencia": 85,
+            "examenes": 45
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Danice Deyanira Cano Barrón",
+              "foto": "/Imagenes_Profes_LOL/Danice_Ilaoi.png",
+              "dificultadMaestro": 1,
+              "calificacion": 5
+            }
+          ]
+        },
+        {
+          "nombre": "Ingenieria de Software",
+          "codigo": "AEB-1054",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 80,
+            "complejidad": 65,
+            "claridad": 85,
+            "asistencia": 80,
+            "examenes": 60
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Edeina Sarai Canul Pech",
+              "foto": "/Imagenes_Profes_LOL/Edeina_Ashe.png",
+              "dificultadMaestro": 2,
+              "calificacion": 5
+            }
+          ]
+        },
+        {
+          "nombre": "Lenguajes de interfaz",
+          "codigo": "SS-0001",
+          "dificultadMateria": 1,
+          "stats": {
+            "cargaTrabajo": 70,
+            "complejidad": 20,
+            "claridad": 95,
+            "asistencia": 50,
+            "examenes": 10
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Edeina Sarai Canul Pech",
+              "foto": "/Imagenes_Profes_LOL/Edeina_Ashe.png",
+              "dificultadMaestro": 1,
+              "calificacion": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "nombre": "7mo semestre",
+      "materias": [
+        {
+          "nombre": "Conmutación y Enrutamiento de Redes de Datos",
+          "codigo": "ACF-0902",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 85,
+            "complejidad": 90,
+            "claridad": 55,
+            "asistencia": 75,
+            "examenes": 90
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. José Luis Tamayo Canul",
+              "foto": "/Imagenes_Profes_LOL/Tamayo_Darius.png",
+              "dificultadMaestro": 3,
+              "calificacion": 3
+            }
+          ]
+        },
+        {
+          "nombre": "Sistemas Programables",
+          "codigo": "AED-1285",
+          "dificultadMateria": 3,
+          "stats": {
+            "cargaTrabajo": 80,
+            "complejidad": 85,
+            "claridad": 75,
+            "asistencia": 80,
+            "examenes": 80
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Gabriel Ubaldo Gonzales Cauich",
+              "foto": "/Imagenes_Profes_LOL/Ubaldo_Rakan.png",
+              "dificultadMaestro": 3,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Taller de Investigación",
+          "codigo": "AEF-1031",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 70,
+            "complejidad": 65,
+            "claridad": 85,
+            "asistencia": 80,
+            "examenes": 70
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Danice Deyanira Cano Barrón",
+              "foto": "/Imagenes_Profes_LOL/Danice_Ilaoi.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Gestión de Proyectos de Software",
+          "codigo": "SCD-1021",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 75,
+            "complejidad": 70,
+            "claridad": 80,
+            "asistencia": 80,
+            "examenes": 75
+          },
+          "maestros": [
+            {
+              "nombre": "Mtra. Edeina Sarai Canul Pech",
+              "foto": "/Imagenes_Profes_LOL/Edeina_Ashe.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        },
+        {
+          "nombre": "Programación Web",
+          "codigo": "ACA-0910",
+          "dificultadMateria": 1,
+          "stats": {
+            "cargaTrabajo": 60,
+            "complejidad": 45,
+            "claridad": 80,
+            "asistencia": 85,
+            "examenes": 30
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Walter Ivan Manzanilla Yuit",
+              "foto": "/Imagenes_Profes_LOL/Walter_Ryze.png",
+              "dificultadMaestro": 1,
+              "calificacion": 5
+            }
+          ]
+        },
+        {
+          "nombre": "Lenguaje y Autómatas 2",
+          "codigo": "SCD-1010",
+          "dificultadMateria": 2,
+          "stats": {
+            "cargaTrabajo": 70,
+            "complejidad": 75,
+            "claridad": 80,
+            "asistencia": 80,
+            "examenes": 70
+          },
+          "maestros": [
+            {
+              "nombre": "Mtro. Luis Gilverto Tec Cetz",
+              "foto": "/Imagenes_Profes_LOL/Tec_Bardo.png",
+              "dificultadMaestro": 2,
+              "calificacion": 4
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
